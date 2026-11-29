@@ -1,12 +1,9 @@
 # analysis-everpeak
-# Proyecto Sprint 5 -Data Analyst - TripleTen
 
-Análisis  que cruza indicadores de congestión vehicular con indicadores económicos de 15 ciudades de 7 países, para identificar en qué ciudades podría tener mayor impacto una inversión en transporte.
+# Contenido del repositorio
 
-## Datos
+Este es un análisis para el proyecto del sprint 5 del bootcamp  que cruza indicadores de congestión vehicular con indicadores económicos de 15 ciudades de 7 países, para identificar en qué ciudades podría tener mayor impacto una inversión en transporte.
 
-- **TomTom Traffic Index**: registros de congestión por ciudad (`tomtom_traffic.csv`). Cubren solo de octubre de 2024 a enero de 2025, por lo que el "año 2024" es un periodo parcial.
-- **OECD Cities**: PIB per cápita, desempleo, PM2.5 y población por ciudad (`oecd_city_economy.csv`), para 2023 y 2024.
 
 ## Flujo del análisis
 
@@ -17,18 +14,15 @@ Análisis  que cruza indicadores de congestión vehicular con indicadores econó
 5. Visualizaciones: distribución del retraso por congestión, distribución del PIB per cápita y comparación por ciudad.
 6. Exportación del dataset final.
 
-## Resultados principales
 
-- Ciudad de México tiene el mayor retraso acumulado por congestión en el periodo analizado.
-- No se observa una relación clara entre PIB per cápita y congestión.
 
-## Limitaciones
+## Conclusiones
 
 - Los datos de tráfico no cubren el año completo.
 - Los resultados son orientativos y no establecen causalidad.
 - El valor de PIB per cápita de Santiago en 2024 debe validarse con la fuente.
 
-## Uso
+## ¿Cómo reproducir
 
 1. Colocar los archivos CSV en la carpeta `datasets/` (o ajusta las rutas en el notebook).
 2. Ejecuta `ladb_mobility_economy_project.ipynb`.
